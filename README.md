@@ -6,67 +6,27 @@
 </p>
 
 <p align="center">
-  <b>Raffly Andieka Putra</b> · Informatics Engineering Student · Machine Learning, Web Programming &amp; Cloud Systems
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-loadout-dark.svg">
+  <img alt="Player 1 Character Select & Tech Loadout: Informatics Engineering university student skilled in Python, C++, JavaScript, HTML5, CSS3, Node.js, PyTorch, Scikit-Learn, Cloud Computing, and Management Information Systems." src="./assets/pacman-loadout-light.svg" width="100%">
+</picture>
 </p>
-
----
-
-**Player 1.** Informatics Engineering university student building a strong foundation across applied Machine Learning, Web Programming, C++, and information systems. I enjoy turning theoretical computer science concepts into practical, working applications—from deep learning image classifiers to full-stack web tools.
-
-**Now playing:** Exploring Computer Vision with PyTorch, full-stack JavaScript & Node.js, Cloud Computing, and Management Information Systems while dodging incoming Job Applications.
-
-### Tech Stack & Knowledge
-
-**Languages & Core CS**  
-![Python](https://img.shields.io/badge/Python-1a1b26?style=for-the-badge&logo=python&logoColor=7aa2f7)
-![C++](https://img.shields.io/badge/C++-1a1b26?style=for-the-badge&logo=cplusplus&logoColor=7dcfff)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1b26?style=for-the-badge&logo=javascript&logoColor=e0af68)
-![HTML5](https://img.shields.io/badge/HTML5-1a1b26?style=for-the-badge&logo=html5&logoColor=f7768e)
-![CSS3](https://img.shields.io/badge/CSS3-1a1b26?style=for-the-badge&logo=css3&logoColor=7aa2f7)
-
-**Web & Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-1a1b26?style=for-the-badge&logo=nodedotjs&logoColor=9ece6a)
-![Streamlit](https://img.shields.io/badge/Streamlit-1a1b26?style=for-the-badge&logo=streamlit&logoColor=f7768e)
-![Git](https://img.shields.io/badge/Git-1a1b26?style=for-the-badge&logo=git&logoColor=ff9e64)
-
-**Machine Learning & Data**  
-![PyTorch](https://img.shields.io/badge/PyTorch-1a1b26?style=for-the-badge&logo=pytorch&logoColor=ff9e64)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1a1b26?style=for-the-badge&logo=scikitlearn&logoColor=e0af68)
-![Pandas](https://img.shields.io/badge/Pandas-1a1b26?style=for-the-badge&logo=pandas&logoColor=bb9af7)
-![NumPy](https://img.shields.io/badge/NumPy-1a1b26?style=for-the-badge&logo=numpy&logoColor=7dcfff)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1a1b26?style=for-the-badge&logo=python&logoColor=9ece6a)
-
-**University Foundations & Domains**  
-`Machine Learning` · `Artificial Intelligence` · `Data Mining` · `Web Programming` · `Cloud Computing` · `Management Information Systems` · `Systems Analysis & Design` · `Formal Languages & Automata` · `Operations Research`
-
----
-
-#### Scoreboard
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-  <img alt="Arcade scoreboard featuring Job Application meme sprites, featured skills and projects, and language bonus items." src="./assets/pacman-score-light.svg" width="100%">
+  <img alt="Arcade scoreboard featuring Job Application meme sprites, Player & Stages progression, and language bonus items." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
 </p>
 
-<details>
-<summary><sub>How to read the arcade board</sub></summary>
-
-- **The enemies** are **Job Application** forms chasing Pacman through the maze until Pacman grabs a power pellet and turns the tables.
-- **Bonus items** highlight my core programming languages across Machine Learning, Web Programming, and C++.
-- **Dark & light mode:** every SVG adapts automatically to your GitHub theme and respects `prefers-reduced-motion`.
-
-<sub>Artwork: custom animated SVG based on the MIT-licensed Pacman template from README Templates, customized with Job Application paper meme sprites.</sub>
-
-</details>
-
-#### Featured Project
-
-- **[Machine-LearningPraUTS](https://github.com/Rampuley/Machine-LearningPraUTS)** — Benchmarked **CNN (PyTorch MobileNetV3-Small Transfer Learning)** against **Random Forest** (using 17 RGB/HSV color and GLCM texture features) for fruit ripeness classification across 3,000 images (Tomato, Banana, and Oil Palm), reaching up to **94.67% accuracy** and deployed with an interactive **Streamlit** dashboard.  
-  <sub>Python · PyTorch · Scikit-Learn · Streamlit · Computer Vision</sub>
-
----
+<p align="center">
+<a href="https://github.com/Rampuley/Machine-LearningPraUTS">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-quest-dark.svg">
+  <img alt="Featured Quest: Machine-LearningPraUTS — CNN (PyTorch MobileNetV3, 94.67% accuracy) vs Random Forest across 3,000 fruit images with Streamlit dashboard." src="./assets/pacman-quest-light.svg" width="100%">
+</picture>
+</a>
+</p>
 
 <p align="center">
 <picture>
